@@ -1,0 +1,39 @@
+# Build output
+cmake-build-*/
+build/
+out/
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.pdb
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+compile_commands.json
+install_manifest.txt
+CTestTestfile.cmake
+CMakeUserPresets.json
+Makefile
+_deps/
+
+# VS Code - keep launch.json and tasks.json, ignore user-specific files
+.vscode/settings.json
+.vscode/c_cpp_properties.json
+.vscode/*.log
+
+# CLion / JetBrains
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Windows
+Thumbs.db
+Desktop.ini

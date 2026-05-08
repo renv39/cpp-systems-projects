@@ -1,0 +1,29 @@
+# Build output
+cmake-build-*/
+build/
+out/
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.pdb
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+install_manifest.txt
+CTestTestfile.cmake
+CMakeUserPresets.json
+Makefile
+_deps/
+
+# CLion / JetBrains
+.idea/
+
+# Windows
+Thumbs.db
+Desktop.ini
