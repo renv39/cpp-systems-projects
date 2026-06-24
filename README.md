@@ -1,6 +1,6 @@
 # C++ Systems Projects
 
-Four progressively complex C++ projects built throughout an Object-Oriented Software Development course at Seneca Polytechnic, covering advanced OOP, templates, STL, memory management, multi-threading, and systems-level design in C++17.
+Four progressively complex C++ projects covering advanced OOP, templates, STL, memory management, multi-threading, and systems-level design in C++17.
 
 ## Projects
 
@@ -11,7 +11,7 @@ Four progressively complex C++ projects built throughout an Object-Oriented Soft
 | 3 | [multimedia-collection](./multimedia-collection/) | Media manager using STL containers, algorithms, functors, and exceptions |
 | 4 | [assembly-line-simulator](./assembly-line-simulator/) | Factory assembly line simulation with workstations, order queues, and a line manager |
 
-> Each project folder has its own README with learning outcomes, technologies used, my responsibilities, and what was provided.
+> Each project folder has its own README detailing the technologies used and what I built.
 
 ## Tech Stack
 
@@ -32,7 +32,3 @@ C++17 · STL · Valgrind · Make · GCC · Linux
 ## Project Progression
 
 The four projects build in complexity: manual memory management and move semantics (1), templates and class hierarchies (2), STL algorithms with no raw loops (3), and a full multi-module simulation combining all prior concepts (4). By the final project, all skills converge into a system with real-world complexity — parsing configuration files, managing inventory, processing orders through a pipeline, and routing completed/incomplete results.
-
----
-
-*Built as part of coursework at Seneca Polytechnic — Computer Programming & Analysis*

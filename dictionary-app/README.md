@@ -35,13 +35,9 @@ A C++ dictionary application that loads word definitions from a CSV file (The Gu
 - Implemented the **`Settings` struct** — global configuration for display mode (`m_show_all`, `m_verbose`) and time unit formatting (`m_time_units`)
 - Ensured **zero memory leaks** across all operations, verified with Valgrind
 
-## Provided Code
+## Scope & Attribution
 
 - `tester_1` module (test driver — not to be modified)
 - `english_large.csv` and `english_small.csv` dictionary data files
 - `Word` struct and `PartOfSpeech` enum definitions
 - Assignment specification with output format requirements and sample output
-
----
-
-*Built as part of coursework at Seneca Polytechnic — Computer Programming & Analysis*

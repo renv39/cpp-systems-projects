@@ -59,7 +59,7 @@ A C++ RPG game system featuring a templated character hierarchy with three chara
 - Members receive +300 max health on join, -300 on leave
 - Full Rule of 5 with shallow copy semantics
 
-## Provided Code
+## Scope & Attribution
 
 - `tester_1` module (test driver)
 - `character` module — `Character` abstract base class with pure virtual interface
@@ -67,7 +67,3 @@ A C++ RPG game system featuring a templated character hierarchy with three chara
 - `weapons` module — `Sword`, `Bow`, `Crossbow`, `Dagger` weapon implementations
 - `health` module — `InfiniteHealth`, `SuperHealth` custom health types
 - Character hierarchy diagram
-
----
-
-*Built as part of coursework at Seneca Polytechnic — Computer Programming & Analysis*

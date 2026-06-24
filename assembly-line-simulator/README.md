@@ -61,14 +61,10 @@ A C++ simulation of a factory assembly line with configurable workstations, cust
 - **`run()`** — performs one iteration: moves one pending order to first station, fills at all stations, attempts to move orders down the line, returns `true` when all orders are processed
 - Used **STL algorithms throughout** (no manual loops except file reading per requirement)
 
-## Provided Code
+## Scope & Attribution
 
 - `tester_1`, `tester_2`, `tester_3` modules (progressive test drivers)
 - `Item` struct definition
 - Input data files: station definitions, customer orders, assembly line configuration
 - Sample output for each tester
 - Assembly line diagram
-
----
-
-*Built as part of coursework at Seneca Polytechnic — Computer Programming & Analysis*

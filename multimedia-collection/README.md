@@ -62,14 +62,10 @@ A C++ multimedia management application that loads books, movies, and TV shows f
 ### `Settings` Struct
 - Global configuration: `m_maxSummaryWidth` for display truncation, `m_tableView` for table-formatted output
 
-## Provided Code
+## Scope & Attribution
 
 - `tester_1` module (test driver)
 - `mediaItem` module — `MediaItem` abstract base class
 - `display()` function implementations for `Book`, `Movie`, and `TvShow` (provided in spec, display logic only)
 - CSV data files: `books.csv`, `movies.csv`, `tvShows.csv`, `episodes.csv`
 - Sample output for validation
-
----
-
-*Built as part of coursework at Seneca Polytechnic — Computer Programming & Analysis*
